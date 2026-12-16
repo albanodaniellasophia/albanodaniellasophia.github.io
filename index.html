@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="description" content="Portfolio of Daniella Sophia A. Albano, Computer Science student specializing in Data Science, open to OJT.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sophia data science portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f6f4ef;--ink:#15141b;--mute:#5b5966;--bl:#2a45f5;--bl2:#1b2fc9;--pk:#ffd3df;--lm:#d6ff3d;--card:#fff;--line:#e2dfd8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{margin:0;font-family:Unbounded,"DM Sans",sans-serif;line-height:1.05;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(34px,5.4vw,64px)}
+h3{font-size:22px;font-weight:500}
+p{margin:0 0 12px;max-width:62ch}
+a{color:inherit}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:14px}
+.wrap{max-width:1280px;margin:0 auto;padding-inline:max(4vw,16px)}
+.sec{padding-block:clamp(60px,8vw,120px)}
+.ph{background:rgba(42,69,245,.1);border-bottom:2px dashed var(--bl);padding:0 4px;border-radius:4px}
+.hero .ph,.contact .ph{background:rgba(255,255,255,.15);border-color:var(--lm)}
+.kick{display:inline-flex;align-items:center;gap:8px;font-family:"IBM Plex Mono",monospace;font-size:14px;margin-bottom:18px}
+.kick::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--bl)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--lm);outline-offset:3px;border-radius:8px}
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--bl);color:#fff}
+header .wrap{display:flex;align-items:center;gap:8px 22px;padding-block:14px;flex-wrap:wrap}
+.logo{font-family:Unbounded;font-weight:800;font-size:20px;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:6px}
+.logo img{width:40px;height:40px;border-radius:50%;object-fit:cover;object-position:50% 15%;border:2px solid var(--lm);background:#fff;margin-right:4px;transition:transform .3s}
+.logo:hover img{transform:rotate(-8deg) scale(1.08)}
+nav{display:flex;gap:4px 20px;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500;padding:8px 0;background:linear-gradient(var(--lm),var(--lm)) 0 100%/0 2px no-repeat;transition:background-size .3s}
+nav a:hover{background-size:100% 2px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:14px;font-weight:700;text-decoration:none;background:var(--lm);color:var(--ink);border:2px solid var(--ink);box-shadow:4px 4px 0 var(--ink);cursor:pointer;font-size:16px;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.o{background:#fff}
+.btn.p{background:var(--pk)}
+/* hero */
+.hero{background:var(--bl);color:#fff;position:relative;overflow:hidden;padding-bottom:clamp(40px,6vw,80px)}
+.cv{position:relative;height:clamp(220px,34vw,440px)}
+#dots{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:crosshair}
+.hint{position:absolute;right:max(4vw,16px);bottom:6px;color:rgba(255,255,255,.65)}
+.stk{position:absolute;font-family:"IBM Plex Mono",monospace;font-size:clamp(12px,1.4vw,16px);padding:7px 14px;border-radius:999px;border:2px solid var(--ink);color:var(--ink);animation:wig 4s ease-in-out infinite;pointer-events:none;white-space:nowrap}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start;position:relative}
+.hgrid h1{font-size:clamp(28px,3.4vw,46px);font-weight:500;line-height:1.12}
+.hgrid h1 mark{background:var(--lm);color:var(--ink);padding:0 .15em;border-radius:6px;font-weight:800}
+.hgrid p{color:#dfe3ff;font-size:18px;margin-top:18px}
+.row{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin-top:24px}
+.nb{background:#fff;color:var(--ink);border-radius:18px;border:2px solid var(--ink);box-shadow:8px 8px 0 var(--ink);overflow:hidden}
+.nb .bar{display:flex;gap:6px;align-items:center;padding:10px 14px;background:var(--pk);border-bottom:2px solid var(--ink)}
+.nb .bar i{width:11px;height:11px;border-radius:50%;border:2px solid var(--ink);background:#fff}
+.nb .bar span{margin-left:8px}
+.nb .in{padding:14px 18px 6px;color:var(--mute)}
+.nb .in b{color:var(--bl);font-weight:500}
+.nb table{width:100%;border-collapse:collapse;font-size:15px}
+.nb td{padding:9px 18px;border-top:1px solid var(--line);vertical-align:top}
+.nb td:first-child{font-family:"IBM Plex Mono",monospace;font-size:13.5px;color:var(--mute);width:38%}
+.nb .ok{display:inline-flex;align-items:center;gap:8px}
+.nb .ok::before{content:"";width:9px;height:9px;border-radius:50%;background:#1db954;animation:pulse 1.8s infinite}
+.nb .ph{background:rgba(42,69,245,.1)}
+/* strip */
+.mq{background:var(--lm);border-block:2px solid var(--ink);overflow:hidden;transform:rotate(-2deg);margin:0 -30px;position:relative;z-index:3;padding:14px 0}
+.mqw{background:linear-gradient(var(--bl) 50%,var(--bg) 50%);padding-block:18px;margin-top:-1px}
+.mq div{display:flex;width:max-content;animation:slide 34s linear infinite}
+.mq span{font-family:Unbounded;font-weight:800;font-size:clamp(20px,2.8vw,32px);padding-inline:20px;white-space:nowrap;color:var(--ink)}
+.mq span.x{color:var(--bl)}
+.mq:hover div{animation-play-state:paused}
+@keyframes slide{to{transform:translateX(-50%)}}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 20px;margin-top:30px;padding-top:22px;border-top:1px solid rgba(255,255,255,.25)}
+.stats div{display:flex;flex-direction:column;gap:6px}
+.stats b{font-family:Unbounded;font-weight:800;font-size:clamp(28px,3vw,40px);color:var(--lm);line-height:1}
+.stats span{font-size:14.5px;color:#dfe3ff;line-height:1.25}
+.hg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;margin-top:36px}
+.hc{background:#fff;border:2px solid var(--ink);border-radius:20px;padding:20px 22px;display:flex;flex-direction:column;gap:6px;box-shadow:5px 5px 0 var(--ink);transition:transform .25s}
+.hc:nth-child(3n+1){rotate:-1deg}.hc:nth-child(3n+2){rotate:.8deg}
+.hc:hover{transform:translateY(-4px) rotate(1deg)}
+.hc .k{align-self:start;font-family:"IBM Plex Mono";font-size:13px;border:1.5px solid var(--ink);border-radius:999px;padding:2px 10px}
+.hc strong{font-size:18px;line-height:1.3;margin-top:6px}
+.hc span.o{color:var(--mute);font-size:15px}
+.pc.ft{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}
+.pc.ft .vis{aspect-ratio:auto;min-height:340px;border-bottom:0;border-right:2px solid var(--ink)}
+.pc.ft h3{font-size:clamp(24px,2.6vw,32px)}
+.pc .sb{font-family:"IBM Plex Mono";font-size:13.5px;color:var(--mute)}
+@keyframes scan{0%,100%{transform:translateY(0)}50%{transform:translateY(150px)}}
+.scan{animation:scan 3.2s ease-in-out infinite}
+@keyframes pop{0%,15%{opacity:0;transform:scale(.6)}30%,100%{opacity:1;transform:none}}
+.pop{transform-box:fill-box;transform-origin:center;animation:pop 3.2s ease-out infinite alternate}
+@media(max-width:700px){.car{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.pc.ft{grid-template-columns:minmax(0,1fr)}.pc.ft .vis{border-right:0;border-bottom:2px solid var(--ink);min-height:260px}}
+.gal{width:100%;display:flex;flex-direction:column;gap:12px}
+.pc.ft .vis{display:flex;align-items:center;padding:56px 18px 18px}
+.shot.cv0{background:transparent;border-color:transparent}
+.shot.cv0 svg{width:100%;height:100%}
+.gbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.gbar .mono{color:#fff}
+.gh{display:flex;justify-content:space-between;align-items:end;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.gh h3{font-family:Unbounded;font-weight:800;font-size:clamp(20px,2.2vw,26px);margin-top:6px}
+.ctl{display:flex;gap:10px;align-items:center}
+.ctl button{width:48px;height:48px;border-radius:14px;border:2px solid var(--ink);background:#fff;color:var(--ink);font-size:20px;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+.ctl button:hover{background:var(--lm)}
+.gs{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;scrollbar-width:none;border-radius:16px}
+.gs::-webkit-scrollbar{display:none}
+.gs figure{flex:0 0 100%;min-width:0;margin:0;scroll-snap-align:start}
+.shot{aspect-ratio:16/8;border:2px solid var(--ink);border-radius:16px;overflow:hidden;background:var(--pk);display:flex;flex-direction:column}
+.shot .tb{display:flex;gap:6px;align-items:center;padding:8px 12px;background:#fff;border-bottom:2px solid var(--ink)}
+.shot .tb i{width:10px;height:10px;border-radius:50%;border:2px solid var(--ink)}
+.shot .tb span{margin-left:10px;flex:1;background:var(--bg);border-radius:999px;padding:2px 12px;font-family:"IBM Plex Mono";font-size:12px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.shot .ct{flex:1;display:grid;place-items:center;position:relative;min-height:0}
+.shot img{width:100%;height:100%;object-fit:contain;background:#fff;cursor:zoom-in}
+.zoom{position:absolute;right:10px;bottom:10px;background:var(--lm);border:2px solid var(--ink);border-radius:999px;padding:4px 12px;font-family:"IBM Plex Mono";font-size:13px;color:var(--ink);cursor:zoom-in}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(21,20,27,.92);display:none;flex-direction:column;align-items:center;justify-content:center;gap:14px;padding:16px}
+.lb.on{display:flex}
+.lb img{max-width:min(1400px,100%);max-height:calc(100vh - 140px);border:2px solid #fff;border-radius:12px;background:#fff;object-fit:contain}
+.lb p{color:#fff;margin:0;text-align:center}
+.lb .ctl button{background:#fff}
+.lb .x{position:absolute;top:14px;right:14px}
+.shot .soon{background:#fff;border:2px dashed var(--ink);border-radius:12px;padding:8px 14px;font-family:"IBM Plex Mono";font-size:13px}
+.gs figcaption{margin-top:10px;font-size:15.5px;color:#fff}
+.gs figcaption b{font-weight:700}
+.gd{display:flex;gap:8px}
+.gd button{width:12px;height:12px;border-radius:50%;border:2px solid var(--ink);background:#fff;padding:0;cursor:pointer}
+.gd button[aria-current="true"]{background:var(--lm)!important}
+.gd button[aria-current="true"]{background:var(--bl);width:30px;border-radius:999px}
+.flt{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.flt button{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--ink);background:#fff;color:var(--ink);font:600 15px "DM Sans",sans-serif;cursor:pointer;display:inline-flex;align-items:center;gap:8px;transition:background .2s,transform .2s}
+.flt button:hover{transform:translateY(-2px)}
+.flt button i{font-style:normal;font-family:"IBM Plex Mono";font-size:12px;background:var(--bg);border-radius:999px;padding:1px 7px}
+.flt button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.flt button[aria-pressed="true"] i{background:var(--lm);color:var(--ink)}
+.hid{display:none!important}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,6vw,90px);align-items:center}
+.about .lead{font-size:clamp(21px,2.2vw,27px);line-height:1.4}
+.about .lead mark{background:var(--pk);padding:0 .15em;border-radius:4px}
+.photo{position:relative;justify-self:center;width:min(100%,380px);aspect-ratio:4/5}
+.photo .f{position:absolute;inset:0;border-radius:200px 200px 24px 24px;background:var(--pk);border:2px solid var(--ink);display:grid;place-items:end center;overflow:hidden}
+.photo .f::before{content:"";position:absolute;left:50%;top:22%;width:34%;aspect-ratio:1;border-radius:50%;background:#fff;transform:translateX(-50%);opacity:.8}
+.photo .f::after{content:"";position:absolute;left:50%;bottom:-18%;width:76%;aspect-ratio:1;border-radius:50%;background:#fff;transform:translateX(-50%);opacity:.8}
+.photo .f img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 0;z-index:1}
+.photo .f span{position:relative;z-index:1;margin-bottom:20px;background:var(--ink);color:#fff;padding:4px 12px;border-radius:8px}
+.photo .b{position:absolute;inset:16px -16px -16px 16px;border-radius:200px 200px 24px 24px;background:var(--bl);z-index:-1}
+.photo .tag{position:absolute;left:-14px;bottom:18%;z-index:2;background:var(--lm);border:2px solid var(--ink);border-radius:12px;padding:8px 14px;transform:rotate(-6deg);font-weight:700}
+.photo{z-index:0}
+/* skills */
+.skills{background:var(--pk)}
+.sg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:18px;margin-top:36px}
+.sk{background:#fff;border:2px solid var(--ink);border-radius:20px;padding:22px;transition:transform .3s}
+.sk:nth-child(odd){transform:rotate(-1.2deg)}.sk:nth-child(even){transform:rotate(1deg)}
+.sk:hover{transform:rotate(0) scale(1.03)}
+.sk h3{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px;font-size:19px}
+.sk h3 span{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;font-size:14px;font-family:"IBM Plex Mono";border:2px solid var(--ink)}
+.chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{border:1.5px solid var(--ink);border-radius:999px;padding:4px 12px;font-size:15px;font-weight:500;background:#fff}
+/* projects carousel */
+.phd{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap}
+.ctl{display:flex;gap:10px}
+.ctl button{width:52px;height:52px;border-radius:14px;border:2px solid var(--ink);background:#fff;font-size:22px;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+.ctl button:hover{background:var(--lm)}
+.car{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;padding:36px 6px 10px 0}
+.pc{background:#fff;border:2px solid var(--ink);border-radius:24px;overflow:hidden;display:flex;flex-direction:column;box-shadow:6px 6px 0 var(--ink)}
+.pc .vis{position:relative;aspect-ratio:16/9;border-bottom:2px solid var(--ink);display:grid;place-items:center;padding:18px}
+.pc .vis svg{width:100%;height:100%}
+.pc .smp{position:absolute;top:12px;right:12px;background:#fff;border:1.5px solid var(--ink);border-radius:999px;padding:2px 10px;font-size:13px}
+.pc .num{position:absolute;top:12px;left:14px;font-family:Unbounded;font-weight:800;font-size:28px;color:var(--ink)}
+.pc .bd{padding:22px 24px 24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.pc h3{font-family:Unbounded;font-weight:800;font-size:23px}
+.pc:hover{transform:translate(-3px,-3px);box-shadow:9px 9px 0 var(--ink)}.pc{transition:transform .25s,box-shadow .25s}
+.pc dl{margin:4px 0 0;display:grid;gap:10px}
+.pc dt{font-family:"IBM Plex Mono";font-size:13px;color:var(--bl)}
+.pc dd{margin:0;font-size:16px}
+.pc .chips{margin-top:auto;padding-top:10px}
+/* journey */
+.jr{position:relative;margin-top:40px;display:grid;gap:0;max-width:900px}
+.jr svg{position:absolute;left:0;top:0;width:60px;height:100%}
+.st{display:grid;grid-template-columns:60px minmax(0,1fr);gap:18px;padding-bottom:34px}
+.st .dot{width:22px;height:22px;border-radius:50%;background:var(--lm);border:3px solid var(--ink);margin:6px auto 0;position:relative;z-index:1}
+.st .bx{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:18px 22px}
+.st[data-k="next"] .bx{background:var(--lm);box-shadow:5px 5px 0 var(--ink)}.st[data-k="next"] .bx p{color:var(--ink)}.st[data-k="next"] .dot{background:var(--bl);animation:pulse 1.8s infinite}
+.st .mono{color:var(--bl)}
+.st h3{font-weight:500;margin:6px 0 8px}
+.st p{color:var(--mute);margin:0}
+.jline{position:absolute;left:29px;top:10px;bottom:40px;width:3px;background:repeating-linear-gradient(var(--ink) 0 8px,transparent 8px 14px)}
+/* resume */
+.rz{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:center;background:var(--lm);border:2px solid var(--ink);border-radius:28px;padding:clamp(22px,4vw,48px);box-shadow:8px 8px 0 var(--ink)}
+.rz h2{font-size:clamp(30px,4.4vw,52px)}
+.file{background:#fff;border:2px solid var(--ink);border-radius:20px;padding:22px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center}
+.doc{width:78px;height:98px;border:2px solid var(--ink);border-radius:8px 24px 8px 8px;background:var(--pk);position:relative;display:grid;place-items:end center;padding-bottom:10px;font-family:"IBM Plex Mono";font-size:13px;font-weight:500;animation:float 4s ease-in-out infinite}
+.doc::before{content:"";position:absolute;left:12px;right:12px;top:16px;height:36px;background:repeating-linear-gradient(var(--ink) 0 2px,transparent 2px 9px);opacity:.5}
+.file strong{font-size:19px;display:block;overflow-wrap:break-word}
+.file .row a{flex:1 1 auto;justify-content:center;white-space:nowrap}
+.file .mono{color:var(--mute)}
+.file .row{grid-column:1/-1;margin-top:4px}
+@keyframes float{50%{translate:0 -6px}}
+@media(max-width:900px){.rz{grid-template-columns:minmax(0,1fr)}}
+/* contact */
+.contact{background:var(--ink);color:#fff;position:relative;overflow:hidden}
+.contact h2{font-size:clamp(40px,7vw,96px)}
+.contact h2 span{color:var(--lm)}
+.cg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:40px}
+.cg div{border:2px solid #3a3946;border-radius:18px;padding:20px 22px;background:var(--ink)}.cg .btn{box-shadow:4px 4px 0 var(--bl)}
+.cg .mono{display:block;color:var(--pk);margin-bottom:4px}
+.cg strong{font-size:18px;font-weight:500;overflow-wrap:anywhere}
+#mini{position:absolute;right:0;top:0;width:min(45%,520px);height:100%;opacity:.5;pointer-events:none}
+footer{background:var(--ink);color:#9c9aa8;text-align:center;padding:0 16px 34px;font-size:14px}
+/* motion */
+@keyframes wig{0%,100%{rotate:var(--r)}50%{rotate:calc(var(--r)*-1)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(29,185,84,.6)}100%{box-shadow:0 0 0 10px rgba(29,185,84,0)}}
+@keyframes grow{0%,100%{transform:scaleY(.4)}50%{transform:scaleY(1)}}
+@keyframes draw{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+.gb{transform-box:fill-box;transform-origin:bottom;animation:grow 3.4s ease-in-out infinite}
+.dr{stroke-dasharray:1000;animation:draw 3s ease-out infinite alternate}
+.js .rv{opacity:0;translate:0 36px;transition:opacity .7s,translate .7s cubic-bezier(.2,.8,.2,1)}
+.js .rv.in{opacity:1;translate:0 0}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}.js .rv{opacity:1;translate:0 0}html{scroll-behavior:auto}}
+@media(max-width:900px){.hgrid,.about{grid-template-columns:minmax(0,1fr)}.photo{width:min(80%,320px)}}
+@media(max-width:700px){.cg{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){nav{width:100%;justify-content:space-between;gap:0 8px;flex-wrap:nowrap}nav a{font-size:14px}.stk{display:none}.nb td{padding:8px 12px}}
+@media(max-width:700px){.car{grid-template-columns:minmax(0,1fr)}}
+.soon{opacity:.5;pointer-events:none;box-shadow:none!important}
+.soon::after{content:" · soon";font-weight:500}
+@media(max-width:560px){.st{grid-template-columns:36px minmax(0,1fr);gap:10px}.jline{left:17px}.st h3{font-size:17px}.st .bx{padding:16px 18px}.file{grid-template-columns:minmax(0,1fr)}.doc{width:56px;height:70px;font-size:11px}.doc::before{top:10px;height:24px;left:9px;right:9px}}
+.pc:hover{transform:none!important;box-shadow:6px 6px 0 var(--ink)!important}
+.gd button[aria-current="true"]{width:12px!important;border-radius:50%!important}
+.ctl button,.ctl button:hover{transform:none}
+.pc.ft .vis{align-items:center!important}
+.gs{align-items:flex-start}
+.gs figcaption{min-height:3.2em}
+.gbar{flex-wrap:nowrap!important;flex:none}
+.gbar .ctl{flex:none}.gd{flex:none}
+@media(min-width:901px){.pc.ft{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}}
+.pc.ft .vis{padding:52px 12px 14px!important}
+.shot{aspect-ratio:1512/797!important}
+.shot.cv0{aspect-ratio:1512/797!important}
+.shot .tb{padding:5px 10px}.shot .tb i{width:8px;height:8px}.shot .tb span{font-size:11px;padding:1px 10px}
+.zoom{padding:2px 9px!important;font-size:12px!important;right:8px!important;bottom:8px!important}
+.shot img{background:#f7f6f2!important}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#top"><img src="photo.jpg" alt="" width="40" height="40">sophia</a>
+<nav aria-label="Main"><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Projects</a><a href="#journey">Journey</a><a href="#resume">Resume</a><a href="#contact">Contact</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero">
+<div class="cv">
+<canvas id="dots" aria-label="Scattered data points gathering to spell Sophia" role="img"></canvas>
+<span class="stk" style="--r:-8deg;left:6%;top:12%;background:var(--lm)">import pandas as pd</span>
+<span class="stk" style="--r:6deg;right:7%;top:8%;background:var(--pk)">model.fit(X, y)</span>
+<span class="stk" style="--r:-5deg;right:16%;bottom:12%;background:#fff">SELECT insight</span>
+<span class="hint mono">move your cursor through the dots</span>
+</div>
+<div class="wrap hgrid">
+<div>
+<h1>Hi, I'm Sophia Albano. I find the <mark>signal</mark> in the noise.</h1>
+<p>Fourth-year Computer Science student specializing in Data Science. I clean, explore and visualize data, then explain what it means in plain words. Looking for an OJT in data analytics or data science.</p>
+<div class="row"><a class="btn" href="#work">See my projects</a><a class="btn o" href="#resume">Get my resume</a></div>
+<div class="stats"><div><b>2</b><span>Cisco certifications</span></div><div><b>3</b><span>academic honors</span></div><div><b>1</b><span>thesis system defended</span></div><div><b>2</b><span>data projects on GitHub</span></div></div>
+</div>
+<div class="nb rv" aria-label="Quick summary">
+<div class="bar"><i></i><i></i><i></i><span class="mono">sophia.ipynb</span></div>
+<div class="in mono"><b>In [1]:</b> sophia.describe()</div>
+<table><tbody>
+<tr><td>full_name</td><td>Daniella Sophia A. Albano</td></tr>
+<tr><td>course</td><td>Bachelor of Science in Computer Science with Specialization in Data Science</td></tr>
+<tr><td>school</td><td>University of Perpetual Help System DALTA, Las Piñas</td></tr>
+<tr><td>year</td><td>4th year</td></tr>
+<tr><td>certified</td><td>Cisco Data Analytics, Data Science with Python</td></tr>
+<tr><td>based_in</td><td>Las Piñas City, Philippines</td></tr>
+<tr><td>status</td><td><span class="ok">Open to OJT</span><span style="display:block;padding-left:17px;white-space:nowrap">Jan 4 – Mar 31, 2027</span></td></tr>
+</tbody></table>
+</div>
+</div>
+</section>
+
+<div class="mqw"><div class="mq" aria-hidden="true"><div id="mq"></div></div></div>
+
+<section class="sec" id="about"><div class="wrap about">
+<div class="rv">
+<div class="kick">about me</div>
+<h2 style="margin-bottom:22px">Curious by default.</h2>
+<p class="lead">I'm a fourth-year Computer Science student at the University of Perpetual Help System DALTA, Las Piñas, specializing in Data Science. I enjoy the path from a <mark>question</mark> to an <mark>answer</mark>: cleaning data, exploring it, finding the pattern and showing it clearly.</p>
+<p>I've learned the basics of Python, data cleaning, data analysis, statistics, visualization and machine learning in school, and I've been practicing them through small projects of my own. I also completed Cisco's courses in Data Analytics and Data Science with Python. I'm looking for an OJT in data analysis or data science where I can learn from a real team and turn data into clear insights. Required OJT hours: 350. Open to onsite, hybrid or remote setups.</p>
+</div>
+<div class="photo rv"><div class="b"></div><div class="f"><img src="photo.jpg" alt="Portrait of Daniella Sophia Albano" width="800" height="800"></div><div class="tag">BSCS · Data Science</div></div>
+</div></section>
+
+<section class="sec skills" id="skills"><div class="wrap">
+<div class="kick">toolkit</div>
+<h2>What I work with</h2>
+<p style="margin-top:12px;color:var(--mute)">From class, my Cisco certifications, my thesis and my own projects.</p>
+<div class="sg" id="sk"></div>
+</div></section>
+
+<section class="sec" id="work"><div class="wrap">
+<div class="phd"><div><div class="kick">projects</div><h2>Things I've built</h2></div></div>
+<p style="margin-top:12px;color:var(--mute)">My defended thesis first, then data projects I did on my own.</p>
+<div class="car" id="pj"></div>
+</div></section>
+
+<section class="sec skills" id="honors"><div class="wrap">
+<div class="kick">recognition</div>
+<h2>Honors, certifications and seminars</h2>
+<div class="flt" id="fh" role="group" aria-label="Filter recognition"><button type="button" data-f="all" aria-pressed="true">All <i>7</i></button><button type="button" data-f="honor" aria-pressed="false">Honors <i>3</i></button><button type="button" data-f="certificate" aria-pressed="false">Certifications <i>2</i></button><button type="button" data-f="seminar" aria-pressed="false">Seminars <i>2</i></button></div>
+<div class="hg" id="hg"></div>
+</div></section>
+
+<section class="sec" id="journey"><div class="wrap">
+<div class="kick">journey</div>
+<h2>Education and experience</h2>
+<div class="flt" id="fj" role="group" aria-label="Filter journey"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="edu" aria-pressed="false">Education</button><button type="button" data-f="exp" aria-pressed="false">Experience</button></div>
+<div class="jr" id="jr"><div class="jline" aria-hidden="true"></div></div>
+</div></section>
+
+<section class="sec" id="resume" style="padding-top:0"><div class="wrap">
+<div class="rz rv">
+<div><div class="kick">resume</div><h2>Grab my resume.</h2><p style="margin-top:14px">My education, projects, skills and contact details in a single PDF, ready to print or share with your team.</p></div>
+<div class="file">
+<div class="doc" aria-hidden="true">PDF</div>
+<div><strong>Albano_Resume.pdf</strong><span class="mono">1 page · Computer Science, Data Science</span></div>
+<div class="row"><a class="btn p" href="https://drive.google.com/uc?export=download&amp;id=1qlEi2L797icTlMjWCcGX3L2nQ0Wc9Vgs" id="cv" target="_blank" rel="noopener">Download resume ↓</a><a class="btn o" href="https://drive.google.com/file/d/1qlEi2L797icTlMjWCcGX3L2nQ0Wc9Vgs/view?usp=sharing" id="cv2" target="_blank" rel="noopener">View in browser</a></div>
+</div>
+</div>
+</div></section>
+
+<section class="sec contact" id="contact"><canvas id="mini" aria-hidden="true"></canvas><div class="wrap" style="position:relative">
+<div class="kick" style="color:var(--pk)">contact</div>
+<h2>Let's find the<br><span>signal together.</span></h2>
+<p style="margin-top:20px;color:#c9c7d4;font-size:19px">Open to OJT and internship offers in data science and analytics, starting January 4, 2027. Email is the quickest way to reach me.</p>
+<div class="cg">
+<div><span class="mono">email</span><strong id="em">albanodaniellasophia@gmail.com</strong><br><button class="btn" id="cp" type="button" style="margin-top:14px">Copy email</button></div>
+<div><span class="mono">linkedin</span><strong>Daniella Sophia Albano</strong><br><a class="btn o" href="https://www.linkedin.com/in/daniella-sophia-albano-1a6301456" target="_blank" rel="noopener" style="margin-top:14px">Open profile ↗</a></div>
+<div><span class="mono">github</span><strong style="overflow-wrap:anywhere">@albanodaniellasophia</strong><br><a class="btn o" href="https://github.com/albanodaniellasophia" target="_blank" rel="noopener" style="margin-top:14px">Open profile ↗</a></div>
+<div><span class="mono">resume</span><strong>Albano_Resume.pdf</strong><br><a class="btn p" href="https://drive.google.com/uc?export=download&amp;id=1qlEi2L797icTlMjWCcGX3L2nQ0Wc9Vgs" target="_blank" rel="noopener" style="margin-top:14px">Get the PDF ↓</a></div>
+</div>
+</div></section>
+</main>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Screenshot, enlarged"><div class="ctl x"><button id="lx" type="button" aria-label="Close">✕</button></div><img id="li" alt=""><p id="lc"></p><div class="ctl"><button id="lp" type="button" aria-label="Previous screenshot">←</button><button id="ln" type="button" aria-label="Next screenshot">→</button></div></div>
+<footer>© 2026 Daniella Sophia A. Albano · Computer Science, Data Science</footer>
+
+<script>
+{
+const D=document,$=id=>D.getElementById(id);
+const motion=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+const mqw=['Python','pandas','Data cleaning','EDA','Statistics','Data visualization','Machine learning','scikit-learn','SQL'];
+const mqh=mqw.map(x=>`<span>${x}</span><span class="x">✦</span>`).join('');$('mq').innerHTML=mqh+mqh;
+
+const skills=[
+ ["Data analysis","#d6ff3d",["Python","pandas","Data cleaning","Exploratory data analysis","Statistics"]],
+ ["Visualization & reporting","#ffd3df",["Data visualization","matplotlib","seaborn","Microsoft Office"]],
+ ["Machine learning","#2a45f5",["scikit-learn","Linear regression","Random forest","Model evaluation"]],
+ ["Data tools","#d6ff3d",["SQL basics","Supabase (PostgreSQL)","Google Colab","Jupyter Notebook","GitHub"]],
+ ["Web development","#ffd3df",["HTML","Tailwind CSS","JavaScript","Google Gemini API"]],
+ ["How I work","#fff",["Problem solving","Attention to detail","Teamwork","Willingness to learn"]]
+];
+$('sk').innerHTML=skills.map(([h,c,l],i)=>`<div class="sk rv"><h3>${h}<span style="background:${c};color:${c=='#2a45f5'?'#fff':'#15141b'}">${i+1}</span></h3><ul class="chips">${l.map(x=>`<li>${x}</li>`).join('')}</ul></div>`).join('');
+
+const vis={
+ pet:`<svg viewBox="0 0 480 300"><ellipse cx="170" cy="282" rx="110" ry="10" fill="#15141b" opacity=".25"/><path d="M80 60 Q80 40 100 40 H240 Q260 40 260 60 L270 270 H70 Z" fill="#fff" stroke="#15141b" stroke-width="3"/><path d="M80 60 H260" stroke="#15141b" stroke-width="3"/><rect x="100" y="80" width="140" height="46" rx="10" fill="#ffd3df" stroke="#15141b" stroke-width="2"/><g fill="#15141b"><circle cx="150" cy="108" r="8"/><circle cx="136" cy="94" r="4.5"/><circle cx="148" cy="88" r="4.5"/><circle cx="162" cy="90" r="4.5"/><circle cx="170" cy="100" r="4.5"/></g><text x="200" y="110" font-family="IBM Plex Mono,monospace" font-size="14" fill="#15141b">FOOD</text><g fill="#c9c6d4">${[150,172,194,216,238].map((y,i)=>`<rect x="100" y="${y}" width="${[140,110,130,96,120][i]}" height="9" rx="4"/>`).join('')}</g><g class="scan"><rect x="86" y="140" width="168" height="4" fill="#d6ff3d"/><rect x="86" y="128" width="168" height="14" fill="#d6ff3d" opacity=".35"/></g><path d="M280 150 h30" stroke="#fff" stroke-width="3" stroke-dasharray="5 5"/>${[['Safe','#3ddc84',70],['Caution','#ffd23f',140],['Toxic','#ff5a5a',210]].map(([t,c,y],i)=>`<g class="pop" style="animation-delay:${i*.35}s"><rect x="320" y="${y}" width="130" height="46" rx="23" fill="${c}" stroke="#15141b" stroke-width="2.5"/><text x="385" y="${y+29}" text-anchor="middle" font-family="DM Sans,sans-serif" font-weight="700" font-size="18" fill="#15141b">${t}</text></g>`).join('')}</svg>`,
+ bars:`<svg viewBox="0 0 480 270">${[60,110,80,150,190,120,90].map((h,i)=>`<rect class="gb" style="animation-delay:-${i*.45}s" x="${40+i*60}" y="${240-h}" width="40" height="${h}" rx="8" fill="${i==4?'#d6ff3d':'#fff'}" stroke="#15141b" stroke-width="2"/>`).join('')}<line x1="20" y1="240" x2="460" y2="240" stroke="#15141b" stroke-width="3"/></svg>`,
+ curve:`<svg viewBox="0 0 480 270"><line x1="40" y1="240" x2="450" y2="40" stroke="#15141b" stroke-dasharray="6 8" stroke-width="2"/><path class="dr" d="M40 240 C 70 90, 170 60, 450 40" stroke="#2a45f5" stroke-width="7" fill="none" stroke-linecap="round"/><path class="dr" style="animation-delay:-1.5s" d="M40 240 C 110 140, 220 90, 450 40" stroke="#15141b" stroke-width="4" fill="none" stroke-linecap="round"/><line x1="40" y1="240" x2="450" y2="240" stroke="#15141b" stroke-width="3"/><line x1="40" y1="240" x2="40" y2="30" stroke="#15141b" stroke-width="3"/></svg>`,
+ line:`<svg viewBox="0 0 480 270"><path d="M30 230 L90 190 L150 205 L210 150 L270 165 L330 110 L390 125 L450 70 L450 250 L30 250Z" fill="#d6ff3d" stroke="#15141b" stroke-width="2"/><path class="dr" d="M30 230 L90 190 L150 205 L210 150 L270 165 L330 110 L390 125 L450 70" stroke="#fff" stroke-width="5" fill="none" stroke-linejoin="round"/>${[[90,190],[210,150],[330,110],[450,70]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="8" fill="#fff" stroke="#15141b" stroke-width="3"/>`).join('')}</svg>`
+};
+const projects=[
+ {t:"KibbleGuard",k:"pet",bg:"#2a45f5",real:1,sub:"Thesis · Nov 2026 · team of 3",q:"Is the food in this bag safe for my cat or dog?",a:"We built a web app that reads a photo of a pet food label with OCR through the Google Gemini API, matches each ingredient against a veterinarian-reviewed safety database of 650+ ingredients, and rates it Safe, Caution, Toxic or Unrated for cats or dogs, flagging the pet's known allergies. I designed and built the Admin Dashboard, which turns scan data into charts: daily verdicts, top risk ingredients and species exposure.",r:"Passed the oral and software examination. Rated Highly Acceptable (4.65 out of 5) by 30 respondents using ISO/IEC 9126, and 2 licensed veterinarians agreed with every Toxic and Caution rating.",tags:["Google Gemini API","OCR","Node.js","Express.js","Supabase (PostgreSQL)","Tailwind CSS","JavaScript","Render"]},
+ {t:"What makes pet food risky?",k:"bars",bg:"#ffd3df",lab:"analysis",url:"https://github.com/albanodaniellasophia/pet-food-risk-analysis/blob/main/pet_food_risk.ipynb",btn:"View notebook ↗",sub:"Data analysis · Dec 2026",q:"How do cats and dogs differ in which pet food ingredients are risky?",a:"Cleaned and analyzed KibbleGuard's cat and dog ingredient tables in Python. Found 173 repeated rows, 33 conflicting ratings and 118 scores saved as text, then merged them into 481 unique ingredients and compared ratings, severity scores and categories across species.",r:"27% of shared ingredients are rated differently for cats and dogs, almost always riskier for cats (like iron, zinc and selenium), which supports checking pet food per species.",tags:["Python","pandas","matplotlib","seaborn","Data cleaning","Google Colab"]},
+ {t:"Filipino family income",k:"line",bg:"#2a45f5",lab:"machine learning",url:"https://github.com/albanodaniellasophia/filipino-family-income/blob/main/filipino_family_income.ipynb",btn:"View notebook ↗",sub:"Data analysis + ML · Dec 2026",q:"What affects how much a Filipino family earns, and can we estimate income without asking about money?",a:"Cleaned PSA survey data on 41,544 households, compared income by region and education, and trained linear regression and random forest models that estimate income from the house, appliances and family size only.",r:"NCR families earn almost 3 times more than ARMM families, and college-educated households earn about twice as much. The model explains about 73% of income differences (R² 0.73), with refrigerators, cellphones and computers as the strongest clues.",tags:["Python","pandas","scikit-learn","Machine learning","Data visualization","Google Colab"]}
+];
+$('pj').innerHTML=projects.map((p,i)=>`<article class="pc${p.real?' ft':''}"><div class="vis" style="background:${p.bg}"><span class="num" style="color:${p.bg=='#2a45f5'?'#fff':'#15141b'}">0${i+1}</span><span class="smp mono">${p.lab||(p.real?'thesis':'sample')}</span>${vis[p.k]}</div><div class="bd"><h3>${p.t}</h3>${p.sub?`<span class="sb">${p.sub}</span>`:''}<dl><div><dt>question</dt><dd>${p.q}</dd></div><div><dt>what I did</dt><dd>${p.a}</dd></div><div><dt>result</dt><dd>${p.r}</dd></div></dl><ul class="chips">${p.tags.map(x=>`<li>${x}</li>`).join('')}</ul>${p.url?`<div class="row" style="margin-top:14px"><a class="btn" href="${p.url}" target="_blank" rel="noopener">${p.btn}</a></div>`:''}${p.real?`<div class="row" style="margin-top:14px"><a class="btn" id="sysl" href="https://kibble-app.onrender.com/mobile-landing.html" target="_blank" rel="noopener">Try KibbleGuard ↗</a></div>`:''}</div></article>`).join('');
+
+const hg=[
+ ["honor","#d6ff3d","Top Student, Third Year BSCS-DS","UPHSD College of Computer Studies","S.Y. 2025–2026"],
+ ["honor","#d6ff3d","Graduated with Honors, Senior High School","UPHSD Las Piñas","S.Y. 2021–2022"],
+ ["honor","#d6ff3d","Best in Work Immersion, Senior High School","UPHSD Las Piñas","S.Y. 2021–2022"],
+ ["certificate","#ffd3df","Data Analytics Essentials","Cisco Networking Academy","Oct 2026"],
+ ["certificate","#ffd3df","Data Science Essentials with Python","Cisco Networking Academy","Oct 2026"],
+ ["seminar","#fff","Synergy of IoT, AI & Robotics","PCS Monthly Membership Meeting and TechTalks, Philippine Computer Society","2026"],
+ ["seminar","#fff","Bits to Brilliance: AI & Robotics, From Code to Creation","UPHSD College of Computer Studies","2024"]
+];
+$('hg').innerHTML=hg.map(([k,c,t,o,y])=>`<div class="hc rv" data-k="${k}"><span class="k" style="background:${c}">${k}</span><strong>${t}</strong><span class="o">${o}</span><span class="mono" style="color:var(--bl)">${y}</span></div>`).join('');
+
+{const v=$('pj').querySelector('.pc.ft .vis');v.querySelector('svg').remove();v.insertAdjacentHTML('beforeend',`<div class="gal"><div class="gs" id="gs" tabindex="0" aria-label="Thesis screenshots, use arrow keys"></div><div class="gbar"><div class="gd" id="gd"></div><div class="ctl"><span class="mono" id="gc">1 / 6</span><button id="gp" type="button" aria-label="Previous slide">←</button><button id="gn" type="button" aria-label="Next slide">→</button></div></div></div>`)}
+const filt=(gid,lid)=>{const g=$(gid),l=$(lid);g.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const f=b.dataset.f;[...g.children].forEach(x=>x.setAttribute('aria-pressed',x==b));[...l.children].forEach(c=>{if(!c.dataset.k)return;const show=f=='all'||c.dataset.k==f||c.dataset.k=='next';c.classList.toggle('hid',!show);if(show){c.classList.add('in');c.animate&&motion&&c.animate([{opacity:0,transform:'scale(.96)'},{opacity:1,transform:'none'}],{duration:280,easing:'ease-out'})}})})};
+filt('fh','hg');filt('fj','jr');
+D.querySelectorAll('a[target="_blank"][href^="#"]').forEach(a=>{a.classList.add('soon');a.setAttribute('aria-disabled','true');a.tabIndex=-1});
+const shots=[
+ {cover:1,t:"How it works",d:"Snap the label, read the ingredients, rate each one for cats or dogs."},
+ {src:"shot-scan.jpg",t:"Check food",d:"Pet owners pick which pet the food is for, then capture or upload a photo of the label for a species-specific check."},
+ {src:"shot-overview.jpg",t:"Overview Dashboard",d:"Registered pets, their allergy watches and recent scans with risk scores."},
+ {src:"shot-wiki.jpg",t:"Ingredient Wiki",d:"A searchable library of 651 ingredients (79 toxic, 179 caution), each with a risk score and separate ratings for dogs and cats."},
+ {src:"shot-admin.jpg",t:"Administrator Dashboard",d:"My part: scans processed, daily Safe, Caution and Toxic verdicts, top risk ingredients and species exposure."},
+ {src:"shot-dbm2.jpg",t:"Ingredient Database Management",d:"Ingredients pet owners scan that have no rating yet wait here, so admins can add them to the database, save them as another name, or dismiss them."}
+];
+const gs=$('gs'),gd=$('gd'),gc=$('gc');
+gs.innerHTML=shots.map((x,i)=>`<figure><div class="shot${x.cover?' cv0':''}">${x.cover?'':'<div class="tb"><i style="background:#ff5a5a"></i><i style="background:#ffd23f"></i><i style="background:#3ddc84"></i><span>kibbleguard</span></div>'}<div class="ct">${x.cover?vis.pet:x.src?`<img src="${x.src}" alt="${x.t}" loading="lazy" data-i="${i}"><button class="zoom" type="button" data-i="${i}">enlarge ⤢</button>`:`<span class="soon">screenshot ${i} coming soon</span>`}</div></div><figcaption><b>${x.t}.</b> ${x.d}</figcaption></figure>`).join('');
+gd.innerHTML=shots.map((x,i)=>`<button type="button" aria-label="Screenshot ${i+1}"></button>`).join('');
+let gi=0;
+const gto=i=>{gi=(i+shots.length)%shots.length;gs.scrollTo({left:gi*(gs.clientWidth+16),behavior:motion?'smooth':'auto'})};
+const gmark=()=>{gi=Math.round(gs.scrollLeft/(gs.clientWidth+16));gc.textContent=`${gi+1} / ${shots.length}`;[...gd.children].forEach((b,j)=>b.setAttribute('aria-current',j==gi))};
+gs.addEventListener('scroll',()=>{clearTimeout(gs._t);gs._t=setTimeout(gmark,60)});
+$('gp').addEventListener('click',()=>gto(gi-1));$('gn').addEventListener('click',()=>gto(gi+1));
+[...gd.children].forEach((b,j)=>b.addEventListener('click',()=>gto(j)));
+gs.addEventListener('keydown',e=>{if(e.key=='ArrowRight'){e.preventDefault();gto(gi+1)}if(e.key=='ArrowLeft'){e.preventDefault();gto(gi-1)}});
+gmark();
+if(motion){let gtm=setInterval(()=>gto(gi+1),5000);const stop=()=>clearInterval(gtm);gs.addEventListener('pointerdown',stop);gs.parentElement.addEventListener('click',stop);gs.addEventListener('focus',stop)}
+const lb=$('lb'),li=$('li'),lc=$('lc'),real=()=>shots.map((x,i)=>i).filter(i=>shots[i].src);let lk=0;
+const lshow=i=>{const r=real();if(!r.length)return;lk=(r.indexOf(i)+r.length)%r.length;const k=r[lk];li.src=shots[k].src;li.alt=shots[k].t;lc.innerHTML=`<b>${shots[k].t}.</b> ${shots[k].d}`;lb.classList.add('on');$('lx').focus()};
+const lstep=d=>{const r=real();lk=(lk+d+r.length)%r.length;lshow(r[lk])};
+gs.addEventListener('click',e=>{const t=e.target.closest('[data-i]');if(t)lshow(+t.dataset.i)});
+$('lx').addEventListener('click',()=>lb.classList.remove('on'));
+lb.addEventListener('click',e=>{if(e.target==lb)lb.classList.remove('on')});
+$('lp').addEventListener('click',()=>lstep(-1));$('ln').addEventListener('click',()=>lstep(1));
+D.addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key=='Escape')lb.classList.remove('on');if(e.key=='ArrowRight')lstep(1);if(e.key=='ArrowLeft')lstep(-1)});
+
+const jr=[
+ ["up next · Jan – Mar 2027","OJT / internship in data science","Target: January 4 to March 31, 2027 (350 hours). Looking for a host company. This is where your team comes in.","next"],
+ ["Dec 2026","Personal data projects","Analyzed KibbleGuard's ingredient database (cats vs dogs) and built a machine learning model that estimates Filipino household income from PSA survey data. Both notebooks are on my GitHub.","exp"],
+ ["Nov 2026","Thesis: KibbleGuard","Image-Based Pet Food Safety and Ingredient Risk Assessment for Felines and Canines. Built with 2 teammates; I built the Admin Dashboard. Passed the oral and software examination, rated Highly Acceptable (4.65 / 5).","exp"],
+ ["A.Y. 2024–2025","2nd Year Representative, Junior Philippine Computer Society (JPCS)","UPHSD Las Piñas Chapter. Represented the 2nd year students as a bona fide member of JPCS National under the Philippine Computer Society.","exp"],
+ ["2022 – present","Bachelor of Science in Computer Science with Specialization in Data Science","University of Perpetual Help System DALTA, Las Piñas. Top Student, Third Year (S.Y. 2025–2026).","edu"],
+ ["2021 – 2022","Senior High School Diploma, ICT strand","University of Perpetual Help System DALTA, Las Piñas. Graduated with Honors and Best in Work Immersion.","edu"],
+ ["2021","High School Diploma","Mary Immaculate Parish Special School.","edu"]
+];
+$('jr').insertAdjacentHTML('beforeend',jr.map(([w,t,d,k])=>`<div class="st rv" data-k="${k}"><div class="dot"></div><div class="bx"><span class="mono">${w}</span><h3>${t}</h3><p>${d}</p></div></div>`).join(''));
+
+/* dots gather into the name */
+const cv=$('dots'),cx=cv.getContext('2d');
+let W=0,H=0,P=[],mx=-1e4,my=-1e4,raf=0,vis_=true;
+const COL=['#ffffff','#ffffff','#ffffff','#d6ff3d','#ffd3df'];
+function build(){
+ const d=devicePixelRatio||1;W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);
+ const o=D.createElement('canvas');o.width=W;o.height=H;const g=o.getContext('2d');
+ let fs=Math.min(H*.78,W/4.1);g.font=`800 ${fs}px Unbounded, sans-serif`;
+ const tw=g.measureText('SOPHIA').width;if(tw>W*.9){fs*=W*.9/tw;g.font=`800 ${fs}px Unbounded, sans-serif`}
+ g.textAlign='center';g.textBaseline='middle';g.fillText('SOPHIA',W/2,H*.54);
+ const px=g.getImageData(0,0,W,H).data,step=Math.max(4,Math.round(W/190));
+ const T=[];for(let y=0;y<H;y+=step)for(let x=0;x<W;x+=step)if(px[(y*W+x)*4+3]>128)T.push([x,y]);
+ const r=Math.max(1.4,step*.38);
+ P=T.map(([x,y],i)=>{const old=P[i];return{x:old?old.x:Math.random()*W,y:old?old.y:Math.random()*H,tx:x,ty:y,vx:0,vy:0,r:r*(.8+Math.random()*.5),c:COL[i%COL.length]}});
+ for(let i=0;i<70;i++)P.push({x:Math.random()*W,y:Math.random()*H,tx:Math.random()*W,ty:Math.random()*H,vx:0,vy:0,r:r*.8,c:'rgba(255,255,255,.35)',f:1});
+ if(!motion){for(const p of P){p.x=p.tx;p.y=p.ty}draw()}
+}
+function draw(){cx.clearRect(0,0,W,H);for(const p of P){cx.fillStyle=p.c;cx.beginPath();cx.arc(p.x,p.y,p.r,0,6.283);cx.fill()}}
+let t=0;
+function step(){t++;
+ for(const p of P){
+  let ax=(p.tx-p.x)*.012,ay=(p.ty-p.y)*.012;
+  if(p.f){ax=Math.sin(t*.01+p.tx)*.02;ay=Math.cos(t*.012+p.ty)*.02}
+  const dx=p.x-mx,dy=p.y-my,d2=dx*dx+dy*dy;
+  if(d2<9000){const f=(9000-d2)/9000*2.2;const d=Math.sqrt(d2)||1;ax+=dx/d*f;ay+=dy/d*f}
+  p.vx=(p.vx+ax)*.86;p.vy=(p.vy+ay)*.86;p.x+=p.vx;p.y+=p.vy;
+  if(p.f){if(p.x<0)p.x=W;if(p.x>W)p.x=0;if(p.y<0)p.y=H;if(p.y>H)p.y=0}
+ }
+ draw();raf=requestAnimationFrame(step)}
+const move=e=>{const r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top};
+cv.addEventListener('pointermove',move);cv.addEventListener('pointerdown',move);
+cv.addEventListener('pointerleave',()=>{mx=my=-1e4});
+const start=()=>{build();const ro=new ResizeObserver(()=>{if(Math.abs(cv.clientWidth-W)>2)build()});ro.observe(cv);
+ if(motion){const io=new IntersectionObserver(es=>{for(const e of es){cancelAnimationFrame(raf);if(e.isIntersecting)raf=requestAnimationFrame(step)}});io.observe(cv)}};
+(D.fonts&&D.fonts.load?D.fonts.load('800 80px Unbounded').catch(()=>{}):Promise.resolve()).then(start);
+
+/* little scatter in contact */
+const m=$('mini'),mc=m.getContext('2d');
+const mini=()=>{const d=devicePixelRatio||1,w=m.clientWidth,h=m.clientHeight;m.width=w*d;m.height=h*d;mc.setTransform(d,0,0,d,0,0);let s=3;const R=()=>(s=s*16807%2147483647)/2147483647;
+ for(let i=0;i<120;i++){const x=R()*w,y=h-(x/w)*h*.8-R()*h*.25;mc.fillStyle=['#d6ff3d','#ffd3df','#2a45f5'][i%3];mc.beginPath();mc.arc(x,y,3+R()*4,0,6.283);mc.fill()}};
+const ro2=new ResizeObserver(mini);ro2.observe(m);
+
+if(motion&&'IntersectionObserver' in window){
+ D.documentElement.classList.add('js');
+ const io=new IntersectionObserver(es=>{for(const e of es)if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}},{threshold:.1});
+ D.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)*.08+'s';io.observe(el)});
+}
+
+const cp=$('cp');
+cp.addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('em').textContent.trim());cp.textContent='Copied'}catch(e){cp.textContent='Select the text to copy'}});
+}
+</script>
+</body>
+</html>
